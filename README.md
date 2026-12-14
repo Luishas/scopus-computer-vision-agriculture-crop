@@ -1,2 +1,3 @@
-# scopus-computer-vision-agriculture-crop
-Repositorio Brochure Scopus
+## Repositorio Brochure Scopus
+Keywords: TITLE-ABS-KEY("computer vision" AND "agriculture" AND "crop")
+By: Juan Diego Leon Gonzales 
